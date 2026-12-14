@@ -1,73 +1,79 @@
-# Hi, I'm Inaayah 👋
+<div align="center">
 
-### AI Undergraduate | Machine Learning | AI for Science | TinyML & Edge AI
+# Inaayah
 
-I'm an Artificial Intelligence undergraduate at **Nanchang University, China**, interested in building machine learning systems that solve scientific and real-world problems.
+### Artificial Intelligence Undergraduate · Nanchang University
 
-My current focus is developing a strong foundation in machine learning and turning research ideas into reproducible experiments, practical projects, and meaningful contributions.
+**Machine Learning · AI for Science · Graph Neural Networks · TinyML & Edge AI**
+
+[![GitHub](https://img.shields.io/badge/GitHub-inayaah-181717?logo=github)](https://github.com/inayaah)
+[![Research](https://img.shields.io/badge/Interests-AI%20for%20Science-176B87)](#research-interests)
+[![Location](https://img.shields.io/badge/Based%20in-Nanchang%2C%20China-C0392B)](#)
+
+</div>
 
 ---
 
-## 🔬 Research Interests
+## About
 
-- **AI for Science (AI4S):** Machine learning for materials discovery and prediction
-- **Crystal Materials:** Crystal stability and property prediction
-- **Graph Neural Networks (GNNs):** Learning from crystal structures and graph representations
-- **TinyML & Edge AI:** Efficient machine learning for resource-constrained devices
-- **Applied Machine Learning:** Model evaluation, generalization, and reliable prediction
+I am an undergraduate student in **Artificial Intelligence at Nanchang University, China**. I am interested in applying machine learning to scientific discovery and practical engineering problems.
 
-## 🚀 Current Work
+I am building my foundations in machine learning, developing research experience, and learning to design clear, reproducible experiments.
 
-| Area | Focus |
+## Research Interests
+
+- **AI for Science (AI4S):** Machine learning methods for scientific discovery.
+- **Materials Informatics:** Crystal stability and materials property prediction.
+- **Graph Neural Networks:** Learning from structured and atomistic representations.
+- **TinyML & Edge AI:** Lightweight models for resource-constrained devices.
+- **Reliable Machine Learning:** Model evaluation, generalization, and performance under distribution shift.
+
+## Current Research & Learning
+
+### Crystal Stability Prediction
+
+Exploring machine-learning approaches for predicting crystal stability, with an emphasis on how changing reference-hull coverage can affect model evaluation.
+
+**Research context:** Materials Project · WBM · Matbench Discovery · Graph Neural Networks
+
+**Status:** Ongoing research project.
+
+### TinyML for In-Vehicle ECU Fingerprinting
+
+Exploring hybrid features and lightweight machine-learning approaches for identifying electronic control units from vehicle data.
+
+**Focus areas:** Feature engineering · Lightweight model evaluation · Edge deployment considerations
+
+**Status:** Project exploration and development.
+
+## Technical Toolkit
+
+| Category | Tools / Topics |
 |---|---|
-| Crystal stability prediction | Exploring machine-learning approaches to predict material stability, with an interest in evaluation under changing reference-hull coverage |
-| TinyML & ECU fingerprinting | Exploring lightweight machine-learning methods and hybrid features for in-vehicle ECU identification |
-| Machine learning practice | Strengthening practical skills through coursework, experiments, and team challenges |
+| Programming | Python |
+| Development | Jupyter Notebook, Git, GitHub |
+| Data & ML | Data analysis, classical machine learning, model evaluation |
+| Currently learning | Deep learning, Graph Neural Networks, TinyML deployment |
 
-*These are ongoing learning and research activities; project details and results will be added as the work develops.*
+I distinguish tools I have used from topics I am actively learning; this list will evolve as I complete more implementations.
 
-## 🧰 Tools & Technologies
+## What I Share
 
-**Currently working with**
-- Python
-- Jupyter Notebook
-- Git & GitHub
+- Reproducible research experiments and code
+- Machine-learning implementations and coursework
+- Project documentation and technical notes
+- Experiments, results, and lessons learned
 
-**Areas I'm developing**
-- Machine Learning and Deep Learning
-- Graph Neural Networks
-- Scientific machine learning
-- Data analysis and model evaluation
-- TinyML and edge deployment
+## Collaboration
 
-## 📌 What You'll Find Here
+I welcome opportunities to learn and collaborate on projects related to **AI for Science, materials informatics, graph machine learning, TinyML, and Edge AI**.
 
-- Research experiments and reproducible code
-- Machine-learning coursework and implementations
-- AI projects and technical explorations
-- Notes and resources from my learning journey
-
-## 🤝 Collaboration
-
-I'm interested in connecting with students, researchers, and developers working in:
-
-- AI for Science and materials informatics
-- Graph machine learning
-- Efficient machine learning, TinyML, and Edge AI
-
-If you are working on related problems, I'd be happy to learn, exchange ideas, and collaborate.
+If your work overlaps with these areas, feel free to connect through GitHub.
 
 ---
 
-## 📊 GitHub Activity
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=inayaah&show_icons=true&hide_border=true" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=inayaah&layout=compact&hide_border=true" height="165" alt="Most used languages" />
-</p>
+<i>Curious about difficult problems. Focused on learning through research and building.</i>
 
----
-
-<p align="center">
-  <i>Learning continuously. Researching thoughtfully. Building with purpose.</i>
-</p>
+</div>
