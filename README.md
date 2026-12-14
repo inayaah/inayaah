@@ -55,4 +55,5 @@ I am looking for **Master's and PhD positions** in efficient AI and edge machine
 
 ## Contact
 
-The best way to reach me is through GitHub — open an issue or start a discussion on any of my repositories.
+- University email: [2017224134@email.ncu.edu.cn](mailto:2017224134@email.ncu.edu.cn)
+- Personal email: [inayaah400@gmail.com](mailto:inayaah400@gmail.com)
