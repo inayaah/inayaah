@@ -14,21 +14,31 @@ Efficient AI · TinyML & Edge AI · AI for Science
 
 ## About
 
-I am an undergraduate student in Artificial Intelligence at Nanchang University. My main research direction is **efficient AI**: lightweight machine-learning models that run in real time on resource-constrained edge devices. I care about careful evaluation and reproducible experiments.
+I am an undergraduate student in Artificial Intelligence at Nanchang University. My research so far has followed **two directions**:
+
+1. **Efficient AI on edge devices** — lightweight machine-learning models that run in real time on small, resource-constrained hardware such as microcontrollers.
+2. **AI for Science** — using machine learning to support scientific discovery, in my case predicting the stability of crystal materials.
+
+In both, I care about careful evaluation and reproducible experiments.
 
 ## Research Interests
 
-- **Efficient AI / TinyML** — small, fast models for microcontrollers and other edge hardware
+**Efficient AI / Edge AI**
+- **TinyML** — small, fast models for microcontrollers and other edge hardware
 - **Embedded and in-vehicle ML** — learning from signals collected on embedded systems
-- **AI for Science** — machine learning for materials property and stability prediction
+
+**AI for Science**
+- **Materials informatics** — machine learning for crystal stability and materials property prediction
+
+**Across both**
 - **Reliable evaluation** — honest metrics, generalisation and distribution shift
 
 ## Current Work
 
-**TinyML for in-vehicle ECU fingerprinting** — *ongoing research, School of AI lab*
+**TinyML for in-vehicle ECU fingerprinting** (Efficient AI) — *ongoing research, School of AI lab*
 Comparing lightweight models (decision trees, random forests, small neural networks) for identifying electronic control units from CAN-bus voltage signals, with the goal of deployment on STM32 / ESP32 microcontrollers.
 
-**Crystal stability prediction** — *ongoing research*
+**Crystal stability prediction** (AI for Science) — *ongoing research*
 Studying machine-learning approaches to predicting crystal stability, and how the coverage of the reference convex hull affects model evaluation.
 
 ## Featured Project
@@ -51,7 +61,7 @@ Python · scikit-learn · pandas · NumPy · PyTorch · Matplotlib · Seaborn ·
 
 ## Open to
 
-I am looking for **Master's and PhD positions** in efficient AI and edge machine learning. If my interests fit your group, I would be glad to hear from you.
+I am looking for **Master's and PhD positions** in efficient / edge AI or AI for Science. If my interests fit your group, I would be glad to hear from you.
 
 ## Contact
 
