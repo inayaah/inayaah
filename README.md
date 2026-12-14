@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/profile-header.svg" alt="Inaayah — Artificial Intelligence Undergraduate" width="100%" />
+
 # Inaayah
 
 ### Artificial Intelligence Undergraduate · Nanchang University
