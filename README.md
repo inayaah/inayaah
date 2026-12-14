@@ -2,7 +2,7 @@
 
 <img src="assets/profile-header.svg" alt="Inaayah — Artificial Intelligence Undergraduate, Nanchang University" width="100%" />
 
-# Inaayah
+# Inaayah (Pinky Jannatul Ferdous)
 
 **Artificial Intelligence Undergraduate · Nanchang University, China**
 
