@@ -1,4 +1,4 @@
-# Hi, I'm Inaya 👋
+# Hi, I'm Inaayah 👋
 
 ### AI Undergraduate | Machine Learning | AI for Science | TinyML & Edge AI
 
