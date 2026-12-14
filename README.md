@@ -1,16 +1,12 @@
 <div align="center">
 
-<img src="assets/profile-header.svg" alt="Inaayah — Artificial Intelligence Undergraduate" width="100%" />
+<img src="assets/profile-header.svg" alt="Inaayah — Artificial Intelligence Undergraduate, Nanchang University" width="100%" />
 
 # Inaayah
 
-### Artificial Intelligence Undergraduate · Nanchang University
+**Artificial Intelligence Undergraduate · Nanchang University, China**
 
-**Machine Learning · AI for Science · Graph Neural Networks · TinyML & Edge AI**
-
-[![GitHub](https://img.shields.io/badge/GitHub-inayaah-181717?logo=github)](https://github.com/inayaah)
-[![Research](https://img.shields.io/badge/Interests-AI%20for%20Science-176B87)](#research-interests)
-[![Location](https://img.shields.io/badge/Based%20in-Nanchang%2C%20China-C0392B)](#)
+Efficient AI · TinyML & Edge AI · AI for Science
 
 </div>
 
@@ -18,64 +14,45 @@
 
 ## About
 
-I am an undergraduate student in **Artificial Intelligence at Nanchang University, China**. I am interested in applying machine learning to scientific discovery and practical engineering problems.
-
-I am building my foundations in machine learning, developing research experience, and learning to design clear, reproducible experiments.
+I am an undergraduate student in Artificial Intelligence at Nanchang University. My main research direction is **efficient AI**: lightweight machine-learning models that run in real time on resource-constrained edge devices. I care about careful evaluation and reproducible experiments.
 
 ## Research Interests
 
-- **AI for Science (AI4S):** Machine learning methods for scientific discovery.
-- **Materials Informatics:** Crystal stability and materials property prediction.
-- **Graph Neural Networks:** Learning from structured and atomistic representations.
-- **TinyML & Edge AI:** Lightweight models for resource-constrained devices.
-- **Reliable Machine Learning:** Model evaluation, generalization, and performance under distribution shift.
+- **Efficient AI / TinyML** — small, fast models for microcontrollers and other edge hardware
+- **Embedded and in-vehicle ML** — learning from signals collected on embedded systems
+- **AI for Science** — machine learning for materials property and stability prediction
+- **Reliable evaluation** — honest metrics, generalisation and distribution shift
 
-## Current Research & Learning
+## Current Work
 
-### Crystal Stability Prediction
+**TinyML for in-vehicle ECU fingerprinting** — *ongoing research, School of AI lab*
+Comparing lightweight models (decision trees, random forests, small neural networks) for identifying electronic control units from CAN-bus voltage signals, with the goal of deployment on STM32 / ESP32 microcontrollers.
 
-Exploring machine-learning approaches for predicting crystal stability, with an emphasis on how changing reference-hull coverage can affect model evaluation.
+**Crystal stability prediction** — *ongoing research*
+Studying machine-learning approaches to predicting crystal stability, and how the coverage of the reference convex hull affects model evaluation.
 
-**Research context:** Materials Project · WBM · Matbench Discovery · Graph Neural Networks
+## Featured Project
 
-**Status:** Ongoing research project.
+### [Diamond Value-Tier Classifier](https://github.com/Hades-Highness/diamond-value-tier-classifier)
+*Course group project, with [@Hades-Highness](https://github.com/Hades-Highness)*
 
-### TinyML for In-Vehicle ECU Fingerprinting
+An end-to-end tabular ML pipeline that classifies diamonds into ordered value tiers.
 
-Exploring hybrid features and lightweight machine-learning approaches for identifying electronic control units from vehicle data.
+- Physics-based repair of inconsistent measurements in the raw data
+- Ordinal ensemble reaching about **0.96 cross-validated Macro-F1**
+- Versioned experiments for reproducible comparison of model variants
+- Robust reading of messy input files
 
-**Focus areas:** Feature engineering · Lightweight model evaluation · Edge deployment considerations
+`Python` · `scikit-learn` · `pandas` · `NumPy`
 
-**Status:** Project exploration and development.
+## Tools
 
-## Technical Toolkit
+Python · scikit-learn · pandas · NumPy · PyTorch · Matplotlib · Seaborn · Jupyter Notebook · Git · STM32 / ESP32
 
-| Category | Tools / Topics |
-|---|---|
-| Programming | Python |
-| Development | Jupyter Notebook, Git, GitHub |
-| Data & ML | Data analysis, classical machine learning, model evaluation |
-| Currently learning | Deep learning, Graph Neural Networks, TinyML deployment |
+## Open to
 
-I distinguish tools I have used from topics I am actively learning; this list will evolve as I complete more implementations.
+I am looking for **Master's and PhD positions** in efficient AI and edge machine learning. If my interests fit your group, I would be glad to hear from you.
 
-## What I Share
+## Contact
 
-- Reproducible research experiments and code
-- Machine-learning implementations and coursework
-- Project documentation and technical notes
-- Experiments, results, and lessons learned
-
-## Collaboration
-
-I welcome opportunities to learn and collaborate on projects related to **AI for Science, materials informatics, graph machine learning, TinyML, and Edge AI**.
-
-If your work overlaps with these areas, feel free to connect through GitHub.
-
----
-
-<div align="center">
-
-<i>Curious about difficult problems. Focused on learning through research and building.</i>
-
-</div>
+The best way to reach me is through GitHub — open an issue or start a discussion on any of my repositories.
