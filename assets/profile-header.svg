@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071426"/><stop offset="1" stop-color="#123b59"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#2ca6c7" stop-opacity=".34"/><stop offset="1" stop-color="#2ca6c7" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1600" height="420" fill="url(#bg)"/>
+<circle cx="1370" cy="205" r="430" fill="url(#glow)"/>
+<g stroke="#6bc9e5" stroke-opacity=".22" stroke-width="1">
+<path d="M0 0V420"/><path d="M70 0V420"/><path d="M140 0V420"/><path d="M210 0V420"/><path d="M280 0V420"/><path d="M350 0V420"/><path d="M420 0V420"/><path d="M490 0V420"/><path d="M560 0V420"/><path d="M630 0V420"/><path d="M700 0V420"/><path d="M770 0V420"/><path d="M840 0V420"/><path d="M910 0V420"/><path d="M980 0V420"/><path d="M1050 0V420"/><path d="M1120 0V420"/><path d="M1190 0V420"/><path d="M1260 0V420"/><path d="M1330 0V420"/><path d="M1400 0V420"/><path d="M1470 0V420"/><path d="M1540 0V420"/><path d="M1610 0V420"/>
+<path d="M0 0H1600"/><path d="M0 70H1600"/><path d="M0 140H1600"/><path d="M0 210H1600"/><path d="M0 280H1600"/><path d="M0 350H1600"/><path d="M0 420H1600"/>
+</g>
+<g fill="none" stroke="#62c8e6" stroke-width="3" stroke-opacity=".65">
+<path d="M1120 95L1225 150 1330 78 1450 142 1530 60M1225 150L1260 270 1390 310 1510 255M1330 78L1400 190 1450 142M1120 95L1160 325 1260 270 1400 190 1510 255"/>
+<path d="M1455 330L1510 215 1565 330 1510 385Z M1510 215V385 M1455 330L1565 330"/>
+</g>
+<g fill="#b9efff" stroke="#5fc4e5" stroke-width="3">
+<circle cx="1120" cy="95" r="8"/><circle cx="1225" cy="150" r="8"/><circle cx="1330" cy="78" r="8"/><circle cx="1450" cy="142" r="8"/><circle cx="1530" cy="60" r="8"/><circle cx="1260" cy="270" r="8"/><circle cx="1390" cy="310" r="8"/><circle cx="1510" cy="255" r="8"/><circle cx="1160" cy="325" r="8"/><circle cx="1400" cy="190" r="8"/>
+</g>
+<text x="88" y="135" fill="#f4f8fc" font-family="Arial,Helvetica,sans-serif" font-size="64" font-weight="700" letter-spacing="3">INAYAAH</text>
+<rect x="90" y="166" width="290" height="6" rx="3" fill="#57c5e5"/>
+<text x="90" y="235" fill="#e0edf6" font-family="Arial,Helvetica,sans-serif" font-size="29">Artificial Intelligence Undergraduate</text>
+<text x="90" y="292" fill="#8dd8ec" font-family="Arial,Helvetica,sans-serif" font-size="23">AI for Science  ·  Graph ML  ·  TinyML &amp; Edge AI</text>
+</svg>
