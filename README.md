@@ -67,3 +67,4 @@ I am looking for **Master's and PhD positions** in efficient / edge AI or AI for
 
 - University email: [2017224134@email.ncu.edu.cn](mailto:2017224134@email.ncu.edu.cn)
 - Personal email: [inayaah400@gmail.com](mailto:inayaah400@gmail.com)
+- ORCID: [0009-0004-5331-115X](https://orcid.org/0009-0004-5331-115X)
