@@ -6,45 +6,28 @@
 
 **Artificial Intelligence Undergraduate · Nanchang University, China**
 
-Efficient AI · TinyML & Edge AI · AI for Science
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--5331--115X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0004-5331-115X) [![University email](https://img.shields.io/badge/Email-NCU-0A66C2?logo=maildotru&logoColor=white)](mailto:2017224134@email.ncu.edu.cn) [![Open to](https://img.shields.io/badge/Open%20to-Master's%20%26%20PhD%20positions-2EA44F)](#open-to-masters-and-phd-positions)
 
 </div>
 
 ---
 
-## About
+I am an undergraduate in Artificial Intelligence at Nanchang University. I build **lightweight machine-learning models for resource-constrained edge devices**, and I also apply ML to **scientific problems in materials**. In both, I care about careful evaluation and reproducible experiments.
 
-I am an undergraduate student in Artificial Intelligence at Nanchang University. My research so far has followed **two directions**:
+## Research
 
-1. **Efficient AI on edge devices** — lightweight machine-learning models that run in real time on small, resource-constrained hardware such as microcontrollers.
-2. **AI for Science** — using machine learning to support scientific discovery, in my case predicting the stability of crystal materials.
+| | Efficient AI on edge devices | AI for Science |
+|---|---|---|
+| **Focus** | TinyML · embedded and in-vehicle ML | Materials informatics |
+| **Current work** | **ECU fingerprinting** — comparing lightweight models (decision trees, random forests, small neural networks) for identifying electronic control units from CAN-bus voltage signals, aiming at deployment on STM32 / ESP32 | **Crystal stability prediction** — studying ML approaches to predicting crystal stability, and how the coverage of the reference convex hull affects model evaluation |
+| **Status** | Ongoing, School of AI lab | Ongoing |
 
-In both, I care about careful evaluation and reproducible experiments.
-
-## Research Interests
-
-**Efficient AI / Edge AI**
-- **TinyML** — small, fast models for microcontrollers and other edge hardware
-- **Embedded and in-vehicle ML** — learning from signals collected on embedded systems
-
-**AI for Science**
-- **Materials informatics** — machine learning for crystal stability and materials property prediction
-
-**Across both**
-- **Reliable evaluation** — honest metrics, generalisation and distribution shift
-
-## Current Work
-
-**TinyML for in-vehicle ECU fingerprinting** (Efficient AI) — *ongoing research, School of AI lab*
-Comparing lightweight models (decision trees, random forests, small neural networks) for identifying electronic control units from CAN-bus voltage signals, with the goal of deployment on STM32 / ESP32 microcontrollers.
-
-**Crystal stability prediction** (AI for Science) — *ongoing research*
-Studying machine-learning approaches to predicting crystal stability, and how the coverage of the reference convex hull affects model evaluation.
+Across both directions I am interested in **reliable evaluation**: honest metrics, generalisation and distribution shift.
 
 ## Featured Project
 
-### [Diamond Value-Tier Classifier](https://github.com/Hades-Highness/diamond-value-tier-classifier)
-*Course group project, with [@Hades-Highness](https://github.com/Hades-Highness)*
+### 💎 [Diamond Value-Tier Classifier](https://github.com/Hades-Highness/diamond-value-tier-classifier)
+*Course group project with [@Hades-Highness](https://github.com/Hades-Highness)*
 
 An end-to-end tabular ML pipeline that classifies diamonds into ordered value tiers.
 
@@ -53,13 +36,11 @@ An end-to-end tabular ML pipeline that classifies diamonds into ordered value ti
 - Versioned experiments for reproducible comparison of model variants
 - Robust reading of messy input files
 
-`Python` · `scikit-learn` · `pandas` · `NumPy`
-
 ## Tools
 
-Python · scikit-learn · pandas · NumPy · PyTorch · Matplotlib · Seaborn · Jupyter Notebook · Git · STM32 / ESP32
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![STM32](https://img.shields.io/badge/STM32-03234B?logo=stmicroelectronics&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32-E7352C?logo=espressif&logoColor=white)
 
-## Open to
+## Open to Master's and PhD positions
 
 I am looking for **Master's and PhD positions** in efficient / edge AI or AI for Science. If my interests fit your group, I would be glad to hear from you.
 
