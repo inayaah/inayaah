@@ -24,7 +24,7 @@ I am an undergraduate in Artificial Intelligence at Nanchang University. I build
 
 Across both directions I am interested in **reliable evaluation**: honest metrics, generalisation and distribution shift.
 
-## Featured Project
+## Featured Projects
 
 ### 💎 [Diamond Value-Tier Classifier](https://github.com/Hades-Highness/diamond-value-tier-classifier)
 *Course group project with [@Hades-Highness](https://github.com/Hades-Highness)*
@@ -36,9 +36,19 @@ An end-to-end tabular ML pipeline that classifies diamonds into ordered value ti
 - Versioned experiments for reproducible comparison of model variants
 - Robust reading of messy input files
 
+### 🔋 [Low-Power Multi-Sensor Data Acquisition Terminal](https://github.com/inayaah/stm32-low-power-daq)
+*Course project, Embedded Real-Time Systems*
+
+A low-power environmental sensing terminal on an STM32L476 microcontroller with FreeRTOS.
+
+- Four decoupled RTOS tasks that talk only through queues, mutexes, an event group and a queue set
+- Custom binary UART protocol with CRC-8 and a resynchronising receiver state machine
+- Low-power design: tickless idle, sensor power gating and one-shot sensor modes
+- KiCad schematic; firmware builds with 0 warnings, and 10/10 host-side unit tests pass
+
 ## Tools
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![STM32](https://img.shields.io/badge/STM32-03234B?logo=stmicroelectronics&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32-E7352C?logo=espressif&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![STM32](https://img.shields.io/badge/STM32-03234B?logo=stmicroelectronics&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32-E7352C?logo=espressif&logoColor=white) ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-2E8B57) ![KiCad](https://img.shields.io/badge/KiCad-314CB0?logo=kicad&logoColor=white)
 
 ## Open to Master's and PhD positions
 
