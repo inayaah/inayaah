@@ -36,6 +36,15 @@ An end-to-end tabular ML pipeline that classifies diamonds into ordered value ti
 - Versioned experiments for reproducible comparison of model variants
 - Robust reading of messy input files
 
+### 🙂 [Facial Expression Recognition: from 132 MB to 75 KB](https://github.com/inayaah/facial-expression-recognition)
+*Course project (Sep 2026), extended with an edge-AI study (Dec 2026)*
+
+Recognises angry, happy, sad and neutral faces (FER-2013), then shrinks the model for embedded devices.
+
+- Original HOG + RBF-SVM system: 62.7 % accuracy, reproduced exactly, but a 132 MB model
+- Compared six smaller alternatives under the same protocol (tune on PublicTest, test once on PrivateTest)
+- A tiny CNN quantized to int8: **71.2 % ± 0.7** (3 seeds) with a **75 KB** model, 1,767× smaller and ~23× faster
+
 ### 🔋 [Low-Power Multi-Sensor Data Acquisition Terminal](https://github.com/inayaah/stm32-low-power-daq)
 *Course project, Embedded Real-Time Systems*
 
