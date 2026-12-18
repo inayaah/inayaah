@@ -12,9 +12,17 @@
 
 ---
 
-I am an undergraduate in Artificial Intelligence at Nanchang University. I build **lightweight machine-learning models for resource-constrained edge devices**, and I also apply ML to **scientific problems in materials**. In both, I care about careful evaluation and reproducible experiments.
+I am an undergraduate in Artificial Intelligence at Nanchang University. My main focus is **efficient AI on edge devices**, and I have also applied ML to **materials science**, studying how reliable ML screening is. In both, I care about careful evaluation and reproducible experiments.
 
-## Research
+## Research Interests
+
+- **Efficient AI** — lightweight, fast machine-learning models that stay accurate under tight memory, compute and energy budgets
+- **Edge AI & TinyML** — running ML directly on microcontrollers (STM32, ESP32)
+- **Hardware fingerprinting** — identifying devices from their physical signals, for in-vehicle and IoT security
+- **AI for Science** — reliable machine-learning screening of crystal materials
+- **Future direction** — efficient AI for robotics and embodied intelligence
+
+## Current Research
 
 | | Efficient AI on edge devices | AI for Science |
 |---|---|---|
@@ -22,7 +30,16 @@ I am an undergraduate in Artificial Intelligence at Nanchang University. I build
 | **Current work** | **ECU fingerprinting** — comparing lightweight models (decision trees, random forests, small neural networks) for identifying electronic control units from CAN-bus voltage signals, aiming at deployment on STM32 / ESP32 | **Crystal stability prediction** — studying ML approaches to predicting crystal stability, and how the coverage of the reference convex hull affects model evaluation |
 | **Status** | Ongoing, School of AI lab | Ongoing |
 
-Across both directions I am interested in **reliable evaluation**: honest metrics, generalisation and distribution shift.
+## Research Agenda
+
+My main goal is **efficient AI that runs on real devices**, not only in simulation. Next, I plan to work on:
+
+- **From laptop to microcontroller** — deploying compressed models (int8 quantization, small CNNs, tree ensembles) on STM32 / ESP32 and measuring real latency, memory and energy, starting with my facial expression model and the ECU fingerprinting models
+- **Model compression for TinyML** — quantization, pruning and knowledge distillation, and how much accuracy each really costs on-device
+- **Reliable edge AI** — models that stay accurate when conditions change (new devices, noise, distribution shift), with honest evaluation
+- **Reliable ML for materials** — evaluation protocols for crystal-stability screening that reflect real discovery settings
+
+In graduate study, I aim to research **efficient and trustworthy on-device machine learning**, and to extend it towards **robotics and embodied intelligence**.
 
 ## Featured Projects
 
@@ -63,7 +80,7 @@ A low-power environmental sensing terminal on an STM32L476 microcontroller with 
 
 ## Open to Master's and PhD positions
 
-I am looking for **Master's and PhD positions** in efficient / edge AI or AI for Science. If my interests fit your group, I would be glad to hear from you.
+I am looking for **Master's and PhD positions** in efficient AI, edge AI / TinyML or AI for Science. If my interests fit your group, I would be glad to hear from you.
 
 ## Contact
 
