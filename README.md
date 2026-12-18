@@ -43,16 +43,6 @@ In graduate study, I aim to research **efficient and trustworthy on-device machi
 
 ## Featured Projects
 
-### 💎 [Diamond Value-Tier Classifier](https://github.com/Hades-Highness/diamond-value-tier-classifier)
-*Course group project with [@Hades-Highness](https://github.com/Hades-Highness)*
-
-An end-to-end tabular ML pipeline that classifies diamonds into ordered value tiers.
-
-- Physics-based repair of inconsistent measurements in the raw data
-- Ordinal ensemble reaching about **0.96 cross-validated Macro-F1**
-- Versioned experiments for reproducible comparison of model variants
-- Robust reading of messy input files
-
 ### 🙂 [Facial Expression Recognition: from a 132 MB SVM to a real-time 152 KB CNN](https://github.com/inayaah/facial-expression-recognition)
 *Course project (Sep 2026), extended with an edge-AI study and a live webcam app (Dec 2026)*
 
@@ -63,6 +53,16 @@ Recognises angry, happy, sad and neutral faces (FER-2013), then shrinks the mode
 - Tiny int8 CNN: **71.2 %** with a **75 KB** model (1,767× smaller); stronger v2: **74.8 % ± 0.2** (3 seeds) with **152 KB**
 - v3 trained on FER+ (10-person) labels: **85.5 %** on those labels at the same **152 KB** (v2: 74.0 %)
 - Live webcam app labels every face in real time (~9 ms per frame on a laptop CPU)
+
+### 💎 [Diamond Value-Tier Classifier](https://github.com/Hades-Highness/diamond-value-tier-classifier)
+*Course group project with [@Hades-Highness](https://github.com/Hades-Highness)*
+
+An end-to-end tabular ML pipeline that classifies diamonds into ordered value tiers.
+
+- Physics-based repair of inconsistent measurements in the raw data
+- Ordinal ensemble reaching about **0.96 cross-validated Macro-F1**
+- Versioned experiments for reproducible comparison of model variants
+- Robust reading of messy input files
 
 ### 🔋 [Low-Power Multi-Sensor Data Acquisition Terminal](https://github.com/inayaah/stm32-low-power-daq)
 *Course project, Embedded Real-Time Systems*
