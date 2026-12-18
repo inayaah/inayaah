@@ -44,6 +44,7 @@ Recognises angry, happy, sad and neutral faces (FER-2013), then shrinks the mode
 - Original HOG + RBF-SVM system: 62.7 % accuracy, reproduced exactly, but a 132 MB model
 - Compared six smaller alternatives under the same protocol (tune on PublicTest, test once on PrivateTest)
 - Tiny int8 CNN: **71.2 %** with a **75 KB** model (1,767× smaller); stronger v2: **74.8 % ± 0.2** (3 seeds) with **152 KB**
+- v3 trained on FER+ (10-person) labels: **85.5 %** on those labels at the same **152 KB** (v2: 74.0 %)
 - Live webcam app labels every face in real time (~9 ms per frame on a laptop CPU)
 
 ### 🔋 [Low-Power Multi-Sensor Data Acquisition Terminal](https://github.com/inayaah/stm32-low-power-daq)
