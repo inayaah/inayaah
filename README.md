@@ -12,7 +12,7 @@
 
 ---
 
-I am an undergraduate in Artificial Intelligence at Nanchang University. My main focus is **efficient AI on edge devices**, and I have also applied ML to **materials science**, studying how reliable ML screening is. In both, I care about careful evaluation and reproducible experiments.
+I am an undergraduate in Artificial Intelligence at Nanchang University. My main focus is **efficient AI on edge devices**, and in **AI for Science** I have also applied ML to materials science, studying how reliable ML screening is. In both, I care about careful evaluation and reproducible experiments.
 
 ## Research Interests
 
