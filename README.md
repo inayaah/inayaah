@@ -6,7 +6,7 @@
 
 **Artificial Intelligence Undergraduate · Nanchang University, China**
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--5331--115X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0004-5331-115X) [![University email](https://img.shields.io/badge/Email-NCU-0A66C2?logo=maildotru&logoColor=white)](mailto:2017224134@email.ncu.edu.cn) [![Open to](https://img.shields.io/badge/Open%20to-Master's%20%26%20PhD%20positions-2EA44F)](#open-to-masters-and-phd-positions)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--5331--115X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0004-5331-115X) [![LinkedIn](https://img.shields.io/badge/LinkedIn-inayaah-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/inayaah) [![University email](https://img.shields.io/badge/Email-NCU-0A66C2?logo=maildotru&logoColor=white)](mailto:2017224134@email.ncu.edu.cn) [![Open to](https://img.shields.io/badge/Open%20to-Master's%20%26%20PhD%20positions-2EA44F)](#open-to-masters-and-phd-positions)
 
 </div>
 
@@ -87,3 +87,4 @@ I am looking for **Master's and PhD positions** in efficient AI, edge AI / TinyM
 - University email: [2017224134@email.ncu.edu.cn](mailto:2017224134@email.ncu.edu.cn)
 - Personal email: [inayaah400@gmail.com](mailto:inayaah400@gmail.com)
 - ORCID: [0009-0004-5331-115X](https://orcid.org/0009-0004-5331-115X)
+- LinkedIn: [linkedin.com/in/inayaah](https://www.linkedin.com/in/inayaah)
