@@ -20,7 +20,7 @@ I am an undergraduate in Artificial Intelligence at Nanchang University. My main
 - **Edge AI & TinyML** — running ML directly on microcontrollers (STM32, ESP32)
 - **Hardware fingerprinting** — identifying devices from their physical signals, for in-vehicle and IoT security
 - **AI for Science** — reliable machine-learning screening of crystal materials
-- **Future direction** — efficient AI for robotics and embodied intelligence
+- **Future directions** — efficient AI for robotics and embodied intelligence, and reliable, efficient ML for scientific discovery
 
 ## Current Research
 
@@ -39,7 +39,7 @@ My main goal is **efficient AI that runs on real devices**, not only in simulati
 - **Reliable edge AI** — models that stay accurate when conditions change (new devices, noise, distribution shift), with honest evaluation
 - **Reliable ML for materials** — evaluation protocols for crystal-stability screening that reflect real discovery settings
 
-In graduate study, I aim to research **efficient and trustworthy on-device machine learning**, and to extend it towards **robotics and embodied intelligence**.
+In graduate study, I aim to research **efficient and trustworthy on-device machine learning**, extend it towards **robotics and embodied intelligence**, and keep applying reliable ML to **AI for Science**.
 
 ## Featured Projects
 
